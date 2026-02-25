@@ -1,0 +1,7 @@
+public class Main {
+    public static void main(String[] args) {
+
+        Gerente gerente = new Gerente("Carlos", 15000, 5000);
+        gerente.calcularSalario();
+    }
+}
